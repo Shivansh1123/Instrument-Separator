@@ -30,6 +30,7 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install -r requirements-minimal.txt
+        pip install musdb museval  # Install optional dependencies for testing
     
     - name: Test basic imports
       run: |
